@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Be My Valentine ❤️</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    padding: 50px 20px;
+}
+
+h1 {
+    font-size: 3em;
+}
+
+p {
+    font-size: 1.2em;
+}
+
+button {
+    padding: 15px 40px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 30px;
+    margin: 15px;
+    cursor: pointer;
+    background: white;
+    color: #ff4b6e;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #ffd1dc;
+}
+
+.hidden {
+    display: none;
+}
+
+.box {
+    background: rgba(255,255,255,0.15);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+/* PHOTO GRID */
+.photos {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+.photos img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<div id="page1">
+    <h1>Will You Be My Valentine? MITALI ❤️</h1>
+    <p>
+        Hey baby, every day with you feels like a dream.<br>
+        You're the person I want to annoy for the rest of my life.<br>
+        So…🎀🫶🏻💌💓will you be my Valentine?👉🏻👈🏻
+    </p>
+    <button onclick="yes()">Yes</button>
+    <button onclick="no()">No</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="hidden">
+    <div class="box">
+        <h1>Good Choice, Baby! ✨</h1>
+        <p>
+            Now you are stuck with me forever 😘<br>
+            No refunds, no exchanges, and no escape.<br>
+            I love you ❤️
+        </p>
+        <button onclick="letter()">Read My Letter 💌</button>
+    </div>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="hidden">
+    <div class="box">
+        <h1>To My Dearest ❤️</h1>
+        <p>
+            My Love,<br><br>
+            Thank you for being the most amazing person in my life.🫶🏻<br>
+            You make every moment feel special.🥰<br>
+            I’m so lucky to have you by my side.😍<br><br>
+            Forever and always,💃🏽<br>
+            Your Love Pagle 💕
+        </p>
+        <button onclick="photos()">Our Photos 📸</button>
+    </div>
+</div>
+
+<!-- PHOTO PAGE -->
+<div id="photoPage" class="hidden">
+    <div class="box">
+        <h1>Our Beautiful Memories 📸</h1>
+        <div class="photos">
+            <img src="phooo2.jpeg">
+            <img src="phooo1.jpeg">
+            <img src="phooo3.jpeg">
+            <img src="phooo4.jpeg">
+        </div>
+        <button onclick="reasons()">Why I Love You 💖</button>
+    </div>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="hidden">
+    <div class="box">
+        <h1>10 Reasons Why I Love You ❤️</h1>
+        <p>
+            1. You are my safe place💗<br>
+            2. Your smile melts my heart💖<br>
+            3. You understand me💕<br>
+            4. You support my dreams💓<br>
+            5. You make me laugh💘<br>
+            6. You care deeply💝<br>
+            7. You are beautiful inside and out💞<br>
+            8. You make my bad days better💟<br>
+            9. You love me as I am💌<br>
+            10. You are my forever 💕
+        </p>
+        <button onclick="final()">Final Surprise 🎁</button>
+    </div>
+</div>
+
+<!-- PAGE 5 -->
+<div id="page5" class="hidden">
+    <div class="box">
+        <h1>Happy Valentine’s Day Pillya❤️‍🩹💌</h1>
+        <p>
+            You mean the world to me😙💋<br>
+            I’m grateful for every second with you.<br>
+            Let’s make today and every day special 💖
+        </p>
+    </div>
+</div>
+
+</div>
+
+<script>
+function yes(){
+    page1.classList.add("hidden");
+    page2.classList.remove("hidden");
+}
+function no(){
+    alert("No is not an option 😜 Try again!");
+}
+function letter(){
+    page2.classList.add("hidden");
+    page3.classList.remove("hidden");
+}
+function photos(){
+    page3.classList.add("hidden");
+    photoPage.classList.remove("hidden");
+}
+function reasons(){
+    photoPage.classList.add("hidden");
+    page4.classList.remove("hidden");
+}
+function final(){
+    page4.classList.add("hidden");
+    page5.classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
